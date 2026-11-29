@@ -1,0 +1,1085 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080810">
+
+    <title>My AI Studio | AI Creation Platform</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="index.css">
+
+    <script src="app.js" defer></script>
+    <script src="voice.js" defer></script>
+    <script src="video.js" defer></script>
+    <script src="editor.js" defer></script>
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+
+            <div class="brand-info">
+                <h2>My AI Studio</h2>
+                <span>Creative Intelligence</span>
+            </div>
+        </div>
+
+        <div class="sidebar-content">
+
+            <div class="sidebar-section">
+                <p class="section-label">WORKSPACE</p>
+
+                <nav class="sidebar-nav">
+
+                    <a href="#dashboard" class="nav-link active" data-page="dashboard">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Dashboard</span>
+                    </a>
+
+                    <a href="#story" class="nav-link" data-page="story">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>Story Generator</span>
+                    </a>
+
+                    <a href="#video" class="nav-link" data-page="video">
+                        <i class="fa-solid fa-film"></i>
+                        <span>AI Video Studio</span>
+                    </a>
+
+                    <a href="#voice" class="nav-link" data-page="voice">
+                        <i class="fa-solid fa-microphone-lines"></i>
+                        <span>AI Voice Studio</span>
+                    </a>
+
+                    <a href="#editor" class="nav-link" data-page="editor">
+                        <i class="fa-solid fa-scissors"></i>
+                        <span>Video Editor</span>
+                    </a>
+
+                </nav>
+            </div>
+
+            <div class="sidebar-section">
+                <p class="section-label">LIBRARY</p>
+
+                <nav class="sidebar-nav">
+
+                    <a href="#projects" class="nav-link" data-page="projects">
+                        <i class="fa-solid fa-folder-open"></i>
+                        <span>My Projects</span>
+                    </a>
+
+                    <a href="#history" class="nav-link" data-page="history">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        <span>Generation History</span>
+                    </a>
+
+                </nav>
+            </div>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <a href="#settings" class="nav-link" data-page="settings">
+                <i class="fa-solid fa-gear"></i>
+                <span>Settings</span>
+            </a>
+
+            <div class="upgrade-card">
+                <div class="upgrade-icon">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+
+                <h3>Unlock Creativity</h3>
+                <p>Explore advanced AI creative tools.</p>
+
+                <button class="upgrade-btn" type="button">
+                    Explore Plans
+                </button>
+            </div>
+
+            <div class="user-profile">
+                <div class="user-avatar">U</div>
+
+                <div class="user-info">
+                    <h4>My Account</h4>
+                    <span>Free Plan</span>
+                </div>
+
+                <button class="profile-menu" type="button" aria-label="Profile options">
+                    <i class="fa-solid fa-ellipsis"></i>
+                </button>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle sidebar" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <strong id="breadcrumbTitle">Dashboard</strong>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="icon-btn" type="button" aria-label="Notifications">
+                    <i class="fa-regular fa-bell"></i>
+                </button>
+
+                <button class="help-btn" type="button">
+                    <i class="fa-regular fa-circle-question"></i>
+                    Help
+                </button>
+
+                <div class="top-avatar">U</div>
+
+            </div>
+
+        </header>
+
+        <div class="page-content" id="pageContent">
+
+            <!-- ==================================
+                 DASHBOARD
+            =================================== -->
+
+            <section class="page-section active" id="dashboard">
+
+                <div class="welcome-section">
+
+                    <div>
+                        <p class="welcome-label">YOUR CREATIVE WORKSPACE</p>
+
+                        <h1>
+                            Create Something
+                            <span>Extraordinary.</span>
+                        </h1>
+
+                        <p class="welcome-description">
+                            Turn your imagination into cinematic videos,
+                            realistic voices and amazing stories.
+                        </p>
+                    </div>
+
+                    <div class="welcome-decoration">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+
+                </div>
+
+                <!-- QUICK CREATE -->
+
+                <section class="quick-create">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Start Creating</h2>
+                            <p>Choose your creative workspace.</p>
+                        </div>
+                    </div>
+
+                    <div class="create-grid">
+
+                        <article class="create-card story-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
+                            <h3>AI Story Generator</h3>
+
+                            <p>Generate engaging stories, scripts and scene descriptions.</p>
+
+                            <a href="#story" class="card-action" data-page="story">
+                                Create Story
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </article>
+
+                        <article class="create-card video-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-film"></i>
+                            </div>
+
+                            <h3>AI Video Generator</h3>
+
+                            <p>Transform text prompts into cinematic video scenes.</p>
+
+                            <a href="#video" class="card-action" data-page="video">
+                                Create Video
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </article>
+
+                        <article class="create-card voice-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-microphone-lines"></i>
+                            </div>
+
+                            <h3>AI Voice Generator</h3>
+
+                            <p>Convert text into natural and expressive voices.</p>
+
+                            <a href="#voice" class="card-action" data-page="voice">
+                                Generate Voice
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </article>
+
+                        <article class="create-card editor-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-scissors"></i>
+                            </div>
+
+                            <h3>AI Video Editor</h3>
+
+                            <p>Combine video clips, narration and music.</p>
+
+                            <a href="#editor" class="card-action" data-page="editor">
+                                Open Editor
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </article>
+
+                    </div>
+
+                </section>
+
+                <!-- MAIN PROMPT -->
+
+                <section class="generation-section">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>AI Creation Studio</h2>
+                            <p>Describe your imagination. Let AI create it.</p>
+                        </div>
+
+                        <span class="status-indicator">
+                            <span></span>
+                            Studio Ready
+                        </span>
+                    </div>
+
+                    <div class="generation-panel">
+
+                        <div class="prompt-header">
+                            <div>
+                                <i class="fa-solid fa-sparkles"></i>
+                                <strong>Creative Prompt</strong>
+                            </div>
+
+                            <span>AI Assistant</span>
+                        </div>
+
+                        <form id="generationForm">
+
+                            <label for="mainPrompt">
+                                Describe your video or story
+                            </label>
+
+                            <textarea
+                                id="mainPrompt"
+                                name="prompt"
+                                maxlength="5000"
+                                required
+                                placeholder="Example: Create a cinematic mythological scene where Lord Hanuman enters the golden kingdom of Lanka..."
+                            ></textarea>
+
+                            <div class="prompt-options">
+
+                                <div class="option-group">
+                                    <label for="contentType">Content Type</label>
+
+                                    <select id="contentType" name="contentType">
+                                        <option value="video">AI Video</option>
+                                        <option value="story">AI Story</option>
+                                        <option value="voice">AI Voice</option>
+                                    </select>
+                                </div>
+
+                                <div class="option-group">
+                                    <label for="language">Language</label>
+
+                                    <select id="language" name="language">
+                                        <option value="hi">Hindi</option>
+                                        <option value="en">English</option>
+                                        <option value="hinglish">Hinglish</option>
+                                    </select>
+                                </div>
+
+                                <div class="option-group">
+                                    <label for="style">Visual Style</label>
+
+                                    <select id="style" name="style">
+                                        <option value="cinematic">Cinematic Realistic</option>
+                                        <option value="animation">3D Animation</option>
+                                        <option value="anime">Anime</option>
+                                        <option value="fantasy">Fantasy</option>
+                                    </select>
+                                </div>
+
+                            </div>
+
+                            <div class="generation-footer">
+
+                                <span class="prompt-note">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                    Your creative workspace
+                                </span>
+
+                                <button type="submit" class="generate-btn">
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                    Generate with AI
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </section>
+
+                <!-- RECENT PROJECTS -->
+
+                <section class="recent-projects">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Recent Projects</h2>
+                            <p>Your latest creative work.</p>
+                        </div>
+
+                        <a href="#projects" class="view-all" data-page="projects">
+                            View All
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="empty-projects" id="recentProjects">
+                        <div class="empty-icon">
+                            <i class="fa-regular fa-folder-open"></i>
+                        </div>
+
+                        <h3>No projects yet</h3>
+
+                        <p>Your generated stories, videos and voices will appear here.</p>
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- ==================================
+                 STORY GENERATOR
+            =================================== -->
+
+            <section class="page-section" id="story">
+
+                <div class="page-title">
+                    <span>CREATIVE TOOLS</span>
+                    <h1>AI Story Generator</h1>
+                    <p>Create original stories and cinematic scripts.</p>
+                </div>
+
+                <div class="generation-panel">
+
+                    <h2>Story Creation</h2>
+
+                    <form id="storyForm">
+
+                        <label for="storyPrompt">Describe your story idea</label>
+
+                        <textarea
+                            id="storyPrompt"
+                            name="storyPrompt"
+                            maxlength="5000"
+                            required
+                            placeholder="Example: Write a mythological story about the birth of Makardhwaj..."
+                        ></textarea>
+
+                        <div class="prompt-options">
+
+                            <div class="option-group">
+                                <label for="storyGenre">Genre</label>
+
+                                <select id="storyGenre">
+                                    <option value="mythology">Mythology</option>
+                                    <option value="fantasy">Fantasy</option>
+                                    <option value="adventure">Adventure</option>
+                                    <option value="horror">Horror</option>
+                                    <option value="history">Historical</option>
+                                </select>
+                            </div>
+
+                            <div class="option-group">
+                                <label for="storyLanguage">Language</label>
+
+                                <select id="storyLanguage">
+                                    <option value="Hindi">Hindi</option>
+                                    <option value="English">English</option>
+                                    <option value="Hinglish">Hinglish</option>
+                                </select>
+                            </div>
+
+                            <div class="option-group">
+                                <label for="storyLength">Story Length</label>
+
+                                <select id="storyLength">
+                                    <option value="short">Short</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="long">Long</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="generate-btn">
+                            <i class="fa-solid fa-sparkles"></i>
+                            Generate Story
+                        </button>
+
+                    </form>
+
+                    <div id="storyStatus" aria-live="polite"></div>
+
+                    <div id="storyResult">
+                        <h3>Generated Story</h3>
+
+                        <textarea
+                            id="generatedStory"
+                            readonly
+                            placeholder="Your generated story will appear here..."
+                        ></textarea>
+
+                        <button type="button" id="copyStoryBtn">
+                            <i class="fa-regular fa-copy"></i>
+                            Copy Story
+                        </button>
+
+                        <button type="button" id="saveStoryBtn">
+                            <i class="fa-solid fa-floppy-disk"></i>
+                            Save Story
+                        </button>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ==================================
+                 VIDEO GENERATOR
+            =================================== -->
+
+            <section class="page-section" id="video">
+
+                <div class="page-title">
+                    <span>CREATIVE TOOLS</span>
+                    <h1>AI Video Studio</h1>
+                    <p>Generate cinematic videos from text prompts.</p>
+                </div>
+
+                <div class="generation-panel">
+
+                    <h2>Video Generation</h2>
+
+                    <label for="videoPrompt">Describe your video</label>
+
+                    <textarea
+                        id="videoPrompt"
+                        maxlength="2000"
+                        placeholder="Describe your cinematic scene in detail..."
+                    ></textarea>
+
+                    <p id="videoCharacterCount">0/2000 characters</p>
+
+                    <label for="negativePrompt">Negative Prompt (Optional)</label>
+
+                    <textarea
+                        id="negativePrompt"
+                        placeholder="Describe what you don't want in the video..."
+                    ></textarea>
+
+                    <div class="prompt-options">
+
+                        <div class="option-group">
+                            <label for="videoDuration">Duration</label>
+
+                            <select id="videoDuration">
+                                <option value="5">5 Seconds</option>
+                                <option value="10">10 Seconds</option>
+                                <option value="15">15 Seconds</option>
+                                <option value="30">30 Seconds</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label for="aspectRatio">Aspect Ratio</label>
+
+                            <select id="aspectRatio">
+                                <option value="9:16">9:16 - Shorts/Reels</option>
+                                <option value="16:9">16:9 - YouTube</option>
+                                <option value="1:1">1:1 - Square</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label for="videoStyle">Video Style</label>
+
+                            <select id="videoStyle">
+                                <option value="Cinematic">Cinematic</option>
+                                <option value="Realistic">Realistic</option>
+                                <option value="3D Animation">3D Animation</option>
+                                <option value="Anime">Anime</option>
+                                <option value="Fantasy">Fantasy</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label for="videoModel">AI Model</label>
+
+                            <select id="videoModel">
+                                <option value="default">Default Model</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <button type="button" id="generateVideoBtn" class="generate-btn">
+                        <i class="fa-solid fa-film"></i>
+                        Generate Video
+                    </button>
+
+                    <button type="button" id="cancelVideoBtn" disabled>
+                        Cancel Generation
+                    </button>
+
+                    <button type="button" id="clearVideoBtn">
+                        Clear
+                    </button>
+
+                    <div id="videoStatus" aria-live="polite">
+                        Waiting for prompt...
+                    </div>
+
+                    <progress id="videoProgress" value="0" max="100"></progress>
+
+                    <p id="videoProgressText">Waiting</p>
+
+                    <div id="videoResult" style="display:none;">
+
+                        <h3>Generated Video Preview</h3>
+
+                        <video
+                            id="generatedVideo"
+                            controls
+                            playsinline
+                            style="width:100%; max-width:700px;"
+                        ></video>
+
+                        <button type="button" id="downloadVideoBtn" disabled>
+                            <i class="fa-solid fa-download"></i>
+                            Download Video
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ==================================
+                 VOICE GENERATOR
+            =================================== -->
+
+            <section class="page-section" id="voice">
+
+                <div class="page-title">
+                    <span>CREATIVE TOOLS</span>
+                    <h1>AI Voice Studio</h1>
+                    <p>Generate speech from your text.</p>
+                </div>
+
+                <div class="generation-panel">
+
+                    <h2>Voice Generation</h2>
+
+                    <label for="voiceText">Enter your narration</label>
+
+                    <textarea
+                        id="voiceText"
+                        maxlength="10000"
+                        placeholder="Enter your narration here..."
+                    ></textarea>
+
+                    <p id="voiceCharacterCount">0 characters</p>
+
+                    <div class="prompt-options">
+
+                        <div class="option-group">
+                            <label for="voiceLanguage">Language</label>
+
+                            <select id="voiceLanguage">
+                                <option value="hi">Hindi</option>
+                                <option value="en">English</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label for="voiceSelect">Available Voice</label>
+
+                            <select id="voiceSelect">
+                                <option value="">Loading voices...</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="option-group">
+                        <label for="voiceSpeed">
+                            Speech Speed: <span id="speedValue">1x</span>
+                        </label>
+
+                        <input
+                            type="range"
+                            id="voiceSpeed"
+                            min="0.5"
+                            max="2"
+                            step="0.1"
+                            value="1"
+                        >
+                    </div>
+
+                    <div class="option-group">
+                        <label for="voicePitch">
+                            Voice Pitch: <span id="pitchValue">1.0</span>
+                        </label>
+
+                        <input
+                            type="range"
+                            id="voicePitch"
+                            min="0"
+                            max="2"
+                            step="0.1"
+                            value="1"
+                        >
+                    </div>
+
+                    <div class="voice-controls">
+
+                        <button type="button" id="generateVoiceBtn" class="generate-btn">
+                            <i class="fa-solid fa-play"></i>
+                            Generate Voice
+                        </button>
+
+                        <button type="button" id="pauseVoiceBtn">
+                            <i class="fa-solid fa-pause"></i>
+                            Pause
+                        </button>
+
+                        <button type="button" id="resumeVoiceBtn">
+                            <i class="fa-solid fa-play"></i>
+                            Resume
+                        </button>
+
+                        <button type="button" id="stopVoiceBtn">
+                            <i class="fa-solid fa-stop"></i>
+                            Stop
+                        </button>
+
+                    </div>
+
+                    <div id="voiceStatus" aria-live="polite">
+                        Ready to generate voice.
+
+                    <div class="voice-download-area">
+                        <button
+                            type="button"
+                            id="downloadVoiceBtn"
+                            disabled
+                        >
+                            <i class="fa-solid fa-download"></i>
+                            Download Audio
+                        </button>
+
+                        <p class="download-note">
+                            Download will be available when an audio file is generated.
+                        </p>
+                    </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ==================================
+                 VIDEO EDITOR
+            =================================== -->
+
+            <section class="page-section" id="editor">
+
+                <div class="page-title">
+                    <span>CREATIVE TOOLS</span>
+                    <h1>AI Video Editor</h1>
+                    <p>Edit, preview and manage your video clips.</p>
+                </div>
+
+                <div class="generation-panel">
+
+                    <h2>Video Workspace</h2>
+
+                    <label for="videoUpload">Upload Video</label>
+
+                    <input
+                        type="file"
+                        id="videoUpload"
+                        accept="video/*"
+                    >
+
+                    <p id="editorFileName">No video selected</p>
+
+                    <video
+                        id="videoPreview"
+                        controls
+                        playsinline
+                        style="width:100%; max-width:800px;"
+                    ></video>
+
+                    <div class="editor-controls">
+
+                        <button type="button" id="playBtn">
+                            <i class="fa-solid fa-play"></i>
+                            Play
+                        </button>
+
+                        <button type="button" id="pauseBtn">
+                            <i class="fa-solid fa-pause"></i>
+                            Pause
+                        </button>
+
+                        <button type="button" id="stopBtn">
+                            <i class="fa-solid fa-stop"></i>
+                            Stop
+                        </button>
+
+                        <button type="button" id="muteBtn">
+                            <i class="fa-solid fa-volume-xmark"></i>
+                            Mute
+                        </button>
+
+                        <button type="button" id="fullscreenBtn">
+                            <i class="fa-solid fa-expand"></i>
+                            Fullscreen
+                        </button>
+
+                    </div>
+
+                    <div class="timeline-section">
+
+                        <p>
+                            <span id="currentTime">00:00</span>
+                            /
+                            <span id="duration">00:00</span>
+                        </p>
+
+                        <input
+                            type="range"
+                            id="seekBar"
+                            min="0"
+                            max="100"
+                            value="0"
+                        >
+
+                    </div>
+
+                    <div class="option-group">
+                        <label for="volumeSlider">Volume</label>
+
+                        <input
+                            type="range"
+                            id="volumeSlider"
+                            min="0"
+                            max="1"
+                            step="0.05"
+                            value="1"
+                        >
+                    </div>
+
+                    <div class="option-group">
+                        <label for="playbackSpeed">Playback Speed</label>
+
+                        <select id="playbackSpeed">
+                            <option value="0.25">0.25x</option>
+                            <option value="0.5">0.5x</option>
+                            <option value="0.75">0.75x</option>
+                            <option value="1" selected>1x</option>
+                            <option value="1.25">1.25x</option>
+                            <option value="1.5">1.5x</option>
+                            <option value="1.75">1.75x</option>
+                            <option value="2">2x</option>
+                        </select>
+                    </div>
+
+                    <h3>Trim Video</h3>
+
+                    <div class="prompt-options">
+
+                        <div class="option-group">
+                            <label for="trimStart">Start Time (seconds)</label>
+
+                            <input
+                                type="number"
+                                id="trimStart"
+                                min="0"
+                                value="0"
+                            >
+                        </div>
+
+                        <div class="option-group">
+                            <label for="trimEnd">End Time (seconds)</label>
+
+                            <input
+                                type="number"
+                                id="trimEnd"
+                                min="0"
+                                value="0"
+                            >
+                        </div>
+
+                    </div>
+
+                    <button type="button" id="trimPreviewBtn">
+                        Preview Trim
+                    </button>
+
+                    <h3>Video Filters</h3>
+
+                    <div class="option-group">
+                        <label for="videoFilter">Filter</label>
+
+                        <select id="videoFilter">
+                            <option value="none">Original</option>
+                            <option value="grayscale(100%)">Grayscale</option>
+                            <option value="sepia(100%)">Sepia</option>
+                            <option value="blur(2px)">Blur</option>
+                            <option value="contrast(130%)">High Contrast</option>
+                        </select>
+                    </div>
+
+                    <div class="option-group">
+                        <label for="brightnessSlider">Brightness</label>
+
+                        <input
+                            type="range"
+                            id="brightnessSlider"
+                            min="0"
+                            max="200"
+                            value="100"
+                        >
+                    </div>
+
+                    <div class="option-group">
+                        <label for="contrastSlider">Contrast</label>
+
+                        <input
+                            type="range"
+                            id="contrastSlider"
+                            min="0"
+                            max="200"
+                            value="100"
+                        >
+                    </div>
+
+                    <div class="option-group">
+                        <label for="saturationSlider">Saturation</label>
+
+                        <input
+                            type="range"
+                            id="saturationSlider"
+                            min="0"
+                            max="200"
+                            value="100"
+                        >
+                    </div>
+
+                    <div class="editor-controls">
+
+                        <button type="button" id="rotateBtn">
+                            <i class="fa-solid fa-rotate-right"></i>
+                            Rotate
+                        </button>
+
+                        <button type="button" id="flipBtn">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                            Flip
+                        </button>
+
+                        <button type="button" id="resetEditorBtn">
+                            <i class="fa-solid fa-rotate-left"></i>
+                            Reset Editor
+                        </button>
+
+                    </div>
+
+                    <div id="editorStatus" aria-live="polite">
+                        Upload a video to get started.
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ==================================
+                 MY PROJECTS
+            =================================== -->
+
+            <section class="page-section" id="projects">
+
+                <div class="page-title">
+                    <span>YOUR LIBRARY</span>
+                    <h1>My Projects</h1>
+                    <p>Manage your saved creative projects.</p>
+                </div>
+
+                <button type="button" data-action="refresh-projects">
+                    <i class="fa-solid fa-rotate"></i>
+                    Refresh Projects
+                </button>
+
+                <div id="projectList" class="project-list">
+                    <p>No projects available yet.</p>
+                </div>
+
+            </section>
+
+            <!-- ==================================
+                 GENERATION HISTORY
+            =================================== -->
+
+            <section class="page-section" id="history">
+
+                <div class="page-title">
+                    <span>YOUR LIBRARY</span>
+                    <h1>Generation History</h1>
+                    <p>View your previous AI generations.</p>
+                </div>
+
+                <button type="button" data-action="clear-history">
+                    <i class="fa-solid fa-trash"></i>
+                    Clear History
+                </button>
+
+                <div id="historyList">
+                    <p>No generation history available.</p>
+                </div>
+
+            </section>
+
+            <!-- ==================================
+                 SETTINGS
+            =================================== -->
+
+            <section class="page-section" id="settings">
+
+                <div class="page-title">
+                    <span>PREFERENCES</span>
+                    <h1>Settings</h1>
+                    <p>Manage your application preferences.</p>
+                </div>
+
+                <div class="generation-panel">
+
+                    <form id="settingsForm">
+
+                        <div class="option-group">
+                            <label for="defaultLanguage">Default Language</label>
+
+                            <select id="defaultLanguage" name="defaultLanguage">
+                                <option value="Hindi">Hindi</option>
+                                <option value="English">English</option>
+                                <option value="Hinglish">Hinglish</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label for="defaultStyle">Default Visual Style</label>
+
+                            <select id="defaultStyle" name="defaultStyle">
+                                <option value="Cinematic">Cinematic</option>
+                                <option value="Realistic">Realistic</option>
+                                <option value="Animation">Animation</option>
+                                <option value="Anime">Anime</option>
+                            </select>
+                        </div>
+
+                        <div class="option-group">
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="notifications"
+                                    checked
+                                >
+                                Enable notifications
+                            </label>
+                        </div>
+
+                        <button type="submit" class="generate-btn">
+                            <i class="fa-solid fa-floppy-disk"></i>
+                            Save Settings
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- FOOTER -->
+
+        <footer class="app-footer">
+            <p>© 2026 My AI Studio. Built for creative minds.</p>
+            <span>Powered by AI Technology</span>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
